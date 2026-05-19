@@ -1,0 +1,11 @@
+include: package:lints/recommended.yaml
+
+linter:
+  rules:
+    - always_declare_return_types
+    - prefer_final_locals
+    - avoid_print
+    - curly_braces_in_flow_control_structures
+    - directives_ordering
+    - sort_constructors_first
+    - use_super_parameters
